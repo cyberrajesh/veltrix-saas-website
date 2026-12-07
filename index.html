@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veltrix AI — SaaS Platform for Customers, Software &amp; AI Websites</title>
+  <meta
+    name="description"
+    content="Build, launch, and scale customer portals, modern SaaS software, and AI-powered websites from one unified cloud platform."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-indigo"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Veltrix AI Home">
+        <span class="brand-mark">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="url(#brandGrad)" />
+            <path d="M8 9.5L14 20L20 9.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="14" cy="9" r="2" fill="#22D3EE" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1" />
+                <stop offset="1" stop-color="#8B5CF6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">Veltrix<span class="brand-accent">AI</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#solutions">Solutions</a>
+        <a href="#studio">AI Studio</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost" data-open-modal="signin">Sign In</button>
+        <button class="btn btn-primary" data-open-modal="trial" data-plan="Growth">Start Free Trial</button>
+        <button
+          class="mobile-toggle"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#solutions" class="mobile-link">Solutions</a>
+      <a href="#studio" class="mobile-link">AI Studio</a>
+      <a href="#workflow" class="mobile-link">Workflow</a>
+      <a href="#pricing" class="mobile-link">Pricing</a>
+      <a href="#security" class="mobile-link">Security</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <div class="mobile-drawer-actions">
+        <button class="btn btn-ghost" data-open-modal="signin">Sign In</button>
+        <button class="btn btn-primary" data-open-modal="trial" data-plan="Growth">Start Free Trial</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span>Veltrix 2.0 — AI Websites, Customer Portals &amp; SaaS APIs</span>
+          </div>
+
+          <h1>
+            One SaaS platform for
+            <span class="gradient-text">Customers, Software &amp; AI Websites</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Launch conversion-ready AI websites, self-serve customer portals, and scalable
+            software backends in minutes. Built for founders, agencies, and product teams who ship fast.
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg" data-open-modal="trial" data-plan="Growth">
+              Start Building Free
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="btn btn-secondary btn-lg" data-open-modal="demo">
+              Book a Live Demo
+            </button>
+          </div>
+
+          <div class="hero-trust-points">
+            <span>✓ No credit card required</span>
+            <span>✓ 14-day full pro access</span>
+            <span>✓ Custom domain &amp; SSL included</span>
+          </div>
+        </div>
+
+        <!-- Interactive Live AI Builder Preview -->
+        <div class="hero-preview-card" aria-label="Interactive SaaS and AI Website Preview">
+          <div class="window-chrome">
+            <div class="chrome-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="chrome-url" id="previewUrl">app.veltrix.ai/studio/ai-website</div>
+            <span class="chrome-status">Live Preview</span>
+          </div>
+
+          <div class="preview-controls">
+            <div class="preset-tabs" role="tablist" aria-label="Product Mode Presets">
+              <button class="preset-tab active" role="tab" aria-selected="true" data-preset="ai-web">
+                AI Website
+              </button>
+              <button class="preset-tab" role="tab" aria-selected="false" data-preset="customer-hub">
+                Customer Portal
+              </button>
+              <button class="preset-tab" role="tab" aria-selected="false" data-preset="saas-app">
+                SaaS Software
+              </button>
+            </div>
+
+            <form class="prompt-bar" id="heroPromptForm">
+              <input
+                type="text"
+                id="heroPromptInput"
+                placeholder="Describe your product (e.g., AI CRM for clinics)..."
+                aria-label="Describe your AI website or software"
+              />
+              <button type="submit" class="btn btn-primary btn-sm">Generate</button>
+            </form>
+          </div>
+
+          <div class="preview-canvas" id="previewCanvas">
+            <div class="preview-top-row">
+              <div>
+                <span class="preview-tag" id="previewTag">AI WEBSITE ENGINE</span>
+                <h2 class="preview-title" id="previewTitle">PulseFlow AI — Smart Support Landing</h2>
+                <p class="preview-desc" id="previewDesc">
+                  Auto-generated hero, pricing matrix, and embedded 24/7 AI concierge trained on your docs.
+                </p>
+              </div>
+              <div class="preview-score">
+                <span class="score-value" id="previewScore">99</span>
+                <span class="score-label">Lighthouse</span>
+              </div>
+            </div>
+
+            <div class="preview-metrics-row">
+              <div class="mini-stat">
+                <span class="mini-stat-label" id="stat1Label">Visitors / mo</span>
+                <strong class="mini-stat-val" id="stat1Val">148.2K</strong>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label" id="stat2Label">Lead Conversion</span>
+                <strong class="mini-stat-val text-cyan" id="stat2Val">+41.8%</strong>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label" id="stat3Label">Edge Latency</span>
+                <strong class="mini-stat-val text-emerald" id="stat3Val">24ms</strong>
+              </div>
+            </div>
+
+            <div class="preview-terminal">
+              <div class="terminal-line">
+                <span class="term-prompt">$</span>
+                <span id="previewCommand">veltrix deploy --mode ai-website --edge global</span>
+              </div>
+              <div class="terminal-output" id="previewOutput">
+                ✓ Trained AI assistant on 34 pages • ✓ Provisioned SSL • Live at https://pulseflow.ai
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trusted Logos -->
+      <div class="container logos-band">
+        <p class="logos-caption">TRUSTED BY 2,400+ SOFTWARE TEAMS, AGENCIES &amp; AI-FIRST BRANDS</p>
+        <div class="logos-row">
+          <div class="logo-item">NEXACLOUD</div>
+          <div class="logo-item">KINETIC LABS</div>
+          <div class="logo-item">ORBITFLOW</div>
+          <div class="logo-item">SYNTHESIS HQ</div>
+          <div class="logo-item">VERDANT AI</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Pillars: Customers, Software, AI Websites -->
+    <section class="section" id="solutions">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">BUILT FOR MODERN TEAMS</span>
+          <h2>Three core engines. One seamless SaaS stack.</h2>
+          <p>
+            Stop stitching together disconnected website builders, CRM tools, and custom software backends.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="feature-card">
+            <div class="icon-box icon-cyan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M17 21V19C17 16.79 15.21 15 13 15H5C2.79 15 1 16.79 1 19V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8" />
+                <path d="M23 21V19C22.99 17.17 21.73 15.59 20 15.13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M16 3.13C17.73 3.58 19 5.17 19 7C19 8.83 17.73 10.42 16 10.87" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>For Customers</h3>
+            <p>
+              Give every customer a branded self-serve portal with real-time onboarding, order or ticket tracking, invoice history, and an instant AI helpdesk.
+            </p>
+            <ul class="check-list">
+              <li>White-label client portals &amp; SSO</li>
+              <li>Automated onboarding checklists</li>
+              <li>24/7 context-aware AI chat support</li>
+            </ul>
+          </article>
+
+          <article class="feature-card featured-border">
+            <div class="icon-box icon-indigo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M16 18L22 12L16 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M8 6L2 12L8 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 4L10 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>For Software</h3>
+            <p>
+              Ship SaaS applications faster with multi-tenant authentication, Stripe-ready subscriptions, webhooks, REST/GraphQL APIs, and role-based permissions.
+            </p>
+            <ul class="check-list">
+              <li>Multi-tenant auth &amp; RBAC out of the box</li>
+              <li>Usage metering &amp; subscription billing</li>
+              <li>Git-synced staging &amp; edge deployments</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box icon-violet">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L14.8 8.5L21.5 9.3L16.5 13.8L17.9 20.5L12 17L6.1 20.5L7.5 13.8L2.5 9.3L9.2 8.5L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>For AI Websites</h3>
+            <p>
+              Turn a plain-English brief into a fast, responsive, SEO-ready AI website with embedded lead capture, dynamic personalization, and A/B copy testing.
+            </p>
+            <ul class="check-list">
+              <li>Prompt-to-page responsive sections</li>
+              <li>Built-in AI copy &amp; SEO optimizer</li>
+              <li>Embedded AI agents &amp; lead qualifiers</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Platform Studio Tabs -->
+    <section class="section section-alt" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">PLATFORM CAPABILITIES</span>
+          <h2>Explore the Veltrix AI Studio</h2>
+          <p>Switch between modules to see how Veltrix powers your entire web and software lifecycle.</p>
+        </div>
+
+        <div class="studio-shell">
+          <div class="studio-tabs" role="tablist" aria-label="Studio Modules">
+            <button class="studio-tab active" role="tab" aria-selected="true" data-studio="builder">
+              <span class="tab-title">AI Website Builder</span>
+              <span class="tab-sub">Prompt-to-production pages</span>
+            </button>
+            <button class="studio-tab" role="tab" aria-selected="false" data-studio="customers">
+              <span class="tab-title">Customer Workspace</span>
+              <span class="tab-sub">Portals, CRM &amp; AI concierge</span>
+            </button>
+            <button class="studio-tab" role="tab" aria-selected="false" data-studio="apis">
+              <span class="tab-title">Software &amp; APIs</span>
+              <span class="tab-sub">SDKs, webhooks &amp; auth</span>
+            </button>
+            <button class="studio-tab" role="tab" aria-selected="false" data-studio="analytics">
+              <span class="tab-title">Growth Analytics</span>
+              <span class="tab-sub">Conversion &amp; AI attribution</span>
+            </button>
+          </div>
+
+          <div class="studio-panel" id="studioPanel">
+            <!-- Dynamically populated by app.js, with initial content for no-JS fallback -->
+            <div class="studio-panel-grid">
+              <div class="studio-panel-info">
+                <span class="badge-soft">AI WEBSITE BUILDER</span>
+                <h3>Generate &amp; customize high-converting AI websites</h3>
+                <p>
+                  Describe your business, choose your palette, and Veltrix generates clean semantic layouts, adaptive mobile views, and an embedded AI assistant trained on your offerings.
+                </p>
+                <div class="studio-kpis">
+                  <div>
+                    <strong>3.4 min</strong>
+                    <span>Avg. time to launch</span>
+                  </div>
+                  <div>
+                    <strong>99 / 100</strong>
+                    <span>Core Web Vitals</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary" data-open-modal="trial" data-plan="Growth">
+                  Launch Your Site
+                </button>
+              </div>
+              <div class="studio-panel-visual">
+                <div class="mock-card">
+                  <div class="mock-header">
+                    <span>Layout Blueprint</span>
+                    <span class="status-pill">Ready to Publish</span>
+                  </div>
+                  <div class="mock-blocks">
+                    <div class="mock-block"><span>Hero + AI Prompt Demo</span><em>Active</em></div>
+                    <div class="mock-block"><span>Dynamic Pricing Matrix</span><em>Synced</em></div>
+                    <div class="mock-block"><span>Customer Onboarding Portal</span><em>Connected</em></div>
+                    <div class="mock-block"><span>AI Lead Qualification Widget</span><em>Online</em></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics / Impact Strip -->
+    <section class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <div class="metric-num">10x</div>
+          <div class="metric-label">Faster product &amp; site launches</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">99.99%</div>
+          <div class="metric-label">Global edge uptime SLA</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">42%</div>
+          <div class="metric-label">Avg. lift in customer signups</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">190+</div>
+          <div class="metric-label">Edge PoPs worldwide</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Workflow -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>From idea to live customer software in 3 steps</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Describe &amp; Configure</h3>
+            <p>
+              Enter your business goals or import an existing repo. Pick AI website templates, customer portal modules, and software auth rules.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Train Your AI &amp; Connect APIs</h3>
+            <p>
+              Upload product docs, connect Stripe or webhooks, and customize your brand tokens in the visual studio or code editor.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Publish to Global Edge</h3>
+            <p>
+              Go live on your custom domain with automatic SSL, real-time customer analytics, and instant rollback protection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TRANSPARENT PRICING</span>
+          <h2>Scale from first launch to enterprise</h2>
+          <p>Start free for 14 days. Upgrade, downgrade, or cancel anytime.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing Interval">
+            <button class="billing-btn active" data-billing="monthly">Monthly</button>
+            <button class="billing-btn" data-billing="annual">
+              Annual <span class="save-badge">Save 20%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Starter -->
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Starter</h3>
+              <p>For solo founders &amp; early AI websites</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="29" data-annual="23">29</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="check-list">
+              <li>Up to 3 AI websites &amp; landing pages</li>
+              <li>1,000 monthly active customer seats</li>
+              <li>Built-in AI chat widget (5K msgs/mo)</li>
+              <li>Custom domain + automatic SSL</li>
+            </ul>
+            <button class="btn btn-secondary btn-full" data-open-modal="trial" data-plan="Starter">
+              Choose Starter
+            </button>
+          </article>
+
+          <!-- Growth -->
+          <article class="price-card price-popular">
+            <div class="popular-pill">Most Popular</div>
+            <div class="price-head">
+              <h3>Growth</h3>
+              <p>For growing SaaS teams &amp; customer hubs</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="79" data-annual="63">79</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="check-list">
+              <li>Unlimited AI websites &amp; A/B experiments</li>
+              <li>25,000 customer portal seats + SSO</li>
+              <li>Full Software API, webhooks &amp; staging</li>
+              <li>AI agent workflows (50K msgs/mo)</li>
+              <li>Priority email &amp; Slack support</li>
+            </ul>
+            <button class="btn btn-primary btn-full" data-open-modal="trial" data-plan="Growth">
+              Start 14-Day Free Trial
+            </button>
+          </article>
+
+          <!-- Enterprise -->
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Enterprise</h3>
+              <p>For multi-product orgs &amp; agencies</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="249" data-annual="199">249</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="check-list">
+              <li>Unlimited workspaces &amp; white-labeling</li>
+              <li>Dedicated VPC &amp; SOC2 compliance pack</li>
+              <li>Custom LLM fine-tuning &amp; SLA 99.99%</li>
+              <li>Dedicated solutions engineer</li>
+            </ul>
+            <button class="btn btn-secondary btn-full" data-open-modal="demo" data-plan="Enterprise">
+              Contact Sales
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">CUSTOMER STORIES</span>
+          <h2>Teams shipping smarter with Veltrix</h2>
+        </div>
+
+        <div class="cards-grid-3">
+          <blockquote class="quote-card">
+            <p>
+              “We replaced three separate tools with Veltrix. Our AI marketing site and customer onboarding portal now run from one codebase, and signups jumped 48% in six weeks.”
+            </p>
+            <footer>
+              <div class="avatar">AR</div>
+              <div>
+                <strong>Aarav Rao</strong>
+                <span>Founder, StackPulse Software</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>
+              “Our agency delivers custom AI-powered client websites in days instead of months. Clients love having their own branded portal to manage leads and analytics.”
+            </p>
+            <footer>
+              <div class="avatar">EL</div>
+              <div>
+                <strong>Elena Lin</strong>
+                <span>Managing Partner, Northstar Digital</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>
+              “The built-in auth, webhook engine, and AI support assistant saved our engineering team at least four sprints. Best SaaS infrastructure decision we made this year.”
+            </p>
+            <footer>
+              <div class="avatar">MK</div>
+              <div>
+                <strong>Marcus Klein</strong>
+                <span>CTO, LuminaCloud</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Compliance -->
+    <section class="section section-alt" id="security">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">ENTERPRISE-GRADE SECURITY</span>
+          <h2>Built to protect your customers, code, and AI data</h2>
+          <p>
+            Security is baked into every layer of Veltrix—from encrypted customer portals to strict AI data boundaries.
+          </p>
+        </div>
+
+        <div class="security-grid">
+          <article class="security-card">
+            <div class="icon-box icon-cyan">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 11V7C8 4.79 9.79 3 12 3C14.21 3 16 4.79 16 7V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>End-to-End Encryption</h3>
+            <p>
+              All website traffic, API calls, and customer portal sessions are protected with TLS 1.3 in transit and AES-256 encryption at rest.
+            </p>
+          </article>
+
+          <article class="security-card">
+            <div class="icon-box icon-indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.6 12 23C16.6 21.6 20 16.8 20 11.5V5.5L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Strict Tenant Isolation</h3>
+            <p>
+              Every customer workspace runs with strict tenant isolation, granular role-based access control (RBAC), and SAML 2.0 / OAuth2 SSO.
+            </p>
+          </article>
+
+          <article class="security-card">
+            <div class="icon-box icon-violet">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 8.5L15.5 15.5M15.5 8.5L8.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Zero Public AI Training</h3>
+            <p>
+              Your proprietary software schemas, internal docs, and customer conversations are never shared or used to train public foundation models.
+            </p>
+          </article>
+
+          <article class="security-card">
+            <div class="icon-box icon-cyan">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 12H15M9 16H13M7 4H17C18.1 4 19 4.9 19 6V20L15.5 18L12 20L8.5 18L5 20V6C5 4.9 5.9 4 7 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Audit Trails &amp; Webhooks</h3>
+            <p>
+              Full immutable audit logs, HMAC-SHA256 signed webhook deliveries, strict CSP headers, and automated daily encrypted backups.
+            </p>
+          </article>
+        </div>
+
+        <div class="trust-badges-row" aria-label="Security Standards">
+          <span class="trust-chip">TLS 1.3 + AES-256</span>
+          <span class="trust-chip">SAML 2.0 &amp; OAuth2 SSO</span>
+          <span class="trust-chip">Tenant Data Isolation</span>
+          <span class="trust-chip">Zero AI Model Training</span>
+          <span class="trust-chip">SOC 2 &amp; GDPR Ready</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I connect my own custom domain and existing software APIs?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              Yes. Every plan includes custom domain binding with automatic SSL certificates, plus REST/GraphQL endpoints and webhooks so your Veltrix site and customer portal integrate seamlessly with your backend.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How does the AI Website generator work for customer-facing brands?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              You describe your business, audience, and tone—or paste an existing URL. Veltrix builds responsive sections, SEO metadata, and an embedded AI concierge trained on your product documentation.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is customer data secure and isolated across tenants?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              Yes. All customer portals enforce strict tenant isolation, encrypted data at rest and in transit, role-based access control (RBAC), and optional SSO/SAML on Growth and Enterprise plans.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I export my code or migrate anytime?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              Absolutely. You retain full ownership of your content, customer records, and frontend/API configurations, with one-click JSON/CSV and static code exports.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-copy">
+            <h2>Ready to launch your SaaS &amp; AI website?</h2>
+            <p>Start free today and give your customers a software experience they will love.</p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn-primary btn-lg" data-open-modal="trial" data-plan="Growth">
+              Start Free Trial
+            </button>
+            <button class="btn btn-secondary btn-lg" data-open-modal="demo">
+              Schedule Demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-name">Veltrix<span class="brand-accent">AI</span></span>
+        </a>
+        <p>
+          The unified SaaS platform for customer portals, software infrastructure, and AI-powered websites.
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter work email for updates" required aria-label="Email for newsletter" />
+          <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="#solutions">Customer Portals</a>
+        <a href="#solutions">Software APIs</a>
+        <a href="#studio">AI Website Builder</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#workflow">How It Works</a>
+        <a href="#testimonials">Customer Stories</a>
+        <a href="#faq">Documentation &amp; FAQ</a>
+        <a href="#top" data-open-modal="demo">Book a Demo</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#top" data-open-modal="demo">Contact Sales</a>
+        <a href="#top" data-open-modal="signin">Customer Sign In</a>
+        <a href="#security">Security &amp; Privacy</a>
+        <a href="#pricing">Enterprise SLA</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Veltrix AI Inc. All rights reserved.</span>
+      <span>Built for Customers, Software &amp; AI Websites</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Modal (Trial / Demo / Sign In) -->
+  <div class="modal-backdrop" id="appModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+      <span class="eyebrow" id="modalEyebrow">GET STARTED</span>
+      <h3 id="modalTitle">Start your 14-day free trial</h3>
+      <p class="modal-sub" id="modalSubtitle">
+        Create your workspace to build AI websites, software apps, and customer portals.
+      </p>
+
+      <form id="modalForm" class="modal-form">
+        <div class="form-group" id="nameGroup">
+          <label for="leadName">Full Name</label>
+          <input type="text" id="leadName" placeholder="Alex Morgan" required />
+        </div>
+
+        <div class="form-group">
+          <label for="leadEmail">Work Email</label>
+          <input type="email" id="leadEmail" placeholder="alex@company.com" required />
+        </div>
+
+        <div class="form-group" id="useCaseGroup">
+          <label for="leadUseCase">What are you building?</label>
+          <select id="leadUseCase">
+            <option value="AI Website">AI Website &amp; Lead Engine</option>
+            <option value="Customer Portal">Customer Portal &amp; Support Hub</option>
+            <option value="SaaS Software">Full-Stack SaaS Software</option>
+            <option value="All-in-One">All-in-One (Customers + Software + AI Web)</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="planGroup">
+          <label for="leadPlan">Selected Plan</label>
+          <select id="leadPlan">
+            <option value="Starter">Starter ($29/mo)</option>
+            <option value="Growth" selected>Growth ($79/mo)</option>
+            <option value="Enterprise">Enterprise ($249/mo)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-lg" id="modalSubmitBtn">
+          Create Workspace
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

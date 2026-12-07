@@ -1,0 +1,16 @@
+{
+  "name": "veltrix-saas-website",
+  "version": "1.0.0",
+  "description": "SaaS website for customers, software teams, and AI websites",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["saas", "ai-websites", "software", "customer-portal", "landing-page"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyberrajesh/veltrix-saas-website.git"
+  },
+  "license": "MIT"
+}
